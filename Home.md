@@ -1,16 +1,20 @@
+<p align="center"><img src="https://i.imgur.com/lGbam9k.png" alt="Towns & Kingdoms Progression" width="100%"></p>
+
 # Towns & Kingdoms Progression
 
-Activity milestones, character levels, skills, collectible titles and a character HUD for Minecraft 1.21.1 / NeoForge.
+Activity milestones, personal character levels, skill-point integration, collectible titles and an optional HUD for Minecraft 1.21.1 / NeoForge.
 
 Press **I**, or click the player portrait in the survival inventory, to open your character sheet.
 
-- [Character guide](https://github.com/Mikaaah/TNK-Progression/blob/main/docs/CHARACTER-GUIDE.md)
-- [Activity coverage](https://github.com/Mikaaah/TNK-Progression/blob/main/docs/ACTIVITY-UPDATE.md)
-- [Titles and reward commands](https://github.com/Mikaaah/TNK-Progression/blob/main/docs/TITLES.md)
-- [Skill configuration](https://github.com/Mikaaah/TNK-Progression/blob/main/skilltree/rebuilt588/README.md)
-- [TNK3 pack guide](https://mikaaah.github.io/TownsAndKingdoms/character/)
+| Guide | What it covers |
+| --- | --- |
+| [Character guide](https://github.com/Mikaaah/TNK-Progression/blob/main/docs/CHARACTER-GUIDE.md) | Levels, caps, teams, commands and config |
+| [Activity coverage](https://github.com/Mikaaah/TNK-Progression/blob/main/docs/ACTIVITY-UPDATE.md) | What counts for each track |
+| [Titles](https://github.com/Mikaaah/TNK-Progression/blob/main/docs/TITLES.md) | Collections, perks and reward commands |
+| [Skill configuration](https://github.com/Mikaaah/TNK-Progression/blob/main/skilltree/rebuilt588/README.md) | The external 588-node tree |
 
-[![Join the Towns & Kingdoms Discord](https://i.imgur.com/Ojgcccm.png)](https://discord.gg/CRYk3uDPVt)
+This guide describes the **0.6.0-beta.1 public source branch**. The [TNK3 field guide](https://mikaaah.github.io/TownsAndKingdoms/character/) describes the pack’s Beta 1.0 setup.
 
-[Join Discord](https://discord.gg/CRYk3uDPVt) · [All mod projects](https://mikaaah.github.io/TownsAndKingdoms/projects/)
-Welcome to the TNK-Progression wiki!
+## TNK development edition
+
+[1.3.0-private.1 guide](https://github.com/Mikaaah/TNK-Progression/tree/feat/boss-levels-activity-help) — keep its matching dependencies and configuration together.
